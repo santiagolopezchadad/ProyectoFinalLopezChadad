@@ -1,0 +1,19 @@
+
+[
+  { "id": 1, 
+  "nombre": "Martillo", 
+  "precio": 3000 
+  },
+  { "id": 2,
+    "nombre": "Destornillador", 
+    "precio": 1500 
+  },
+  { "id": 3,
+    "nombre": "Taladro",
+    "precio": 15000 
+  },
+  { "id": 4, 
+    "nombre": "Llave inglesa", 
+    "precio": 4000 
+  }
+]
